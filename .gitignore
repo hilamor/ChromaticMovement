@@ -1,0 +1,12 @@
+# Generated animations (keep curated examples by force-adding them)
+*_animated.gif
+!examples/*_animated.gif
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store

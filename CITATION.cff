@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Chromatic Movement: Design Tool"
+type: software
+license: MIT
+repository-code: "https://github.com/hilamor/ChromaticMovement"
+authors: &authors
+  - given-names: "Hila"
+    family-names: "Mor"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Quan Connie"
+    family-names: "Gu"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Rani"
+    family-names: "Sheth"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Chenjun"
+    family-names: "Guo"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Chia-Jung"
+    family-names: "Kuo"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Yutong"
+    family-names: "Liu"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Dor"
+    family-names: "Abrahamson"
+    affiliation: "University of California, Berkeley"
+  - given-names: "Benjamin Harvey"
+    family-names: "Miller"
+    affiliation: "Massachusetts Institute of Technology"
+  - given-names: "Eric"
+    family-names: "Paulos"
+    affiliation: "University of California, Berkeley"
+preferred-citation:
+  type: conference-paper
+  title: "Chromatic Movement: Embodied Interactions with Strain-Responsive Color-Changing Materials"
+  authors: *authors
+  collection-title: "Proceedings of the Twenty-first International Conference on Tangible, Embedded, and Embodied Interaction (TEI '27)"
+  publisher:
+    name: "ACM"
+  year: 2027
+  # TODO: uncomment once the DOI is assigned
+  # doi: "10.1145/XXXXXXX.XXXXXXX"
