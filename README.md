@@ -1,9 +1,11 @@
 # Chromatic Movement: Design Tool
 
-For the full paper please refer to **Chromatic Movement: Embodied Interactions with Strain-Responsive Color-Changing Materials**, TEI '27 (DOI:10.1145/3830006.3864410).
+For the full paper please refer to **Chromatic Movement: Embodied Interactions with Strain-Responsive Color-Changing Materials, TEI 27'** 
 
-**Authors:** Hila Mor¹, Quan Connie Gu¹, Rani Sheth¹, Chenjun Guo¹, Chia-Jung Kuo¹, Yutong Liu¹, Dor Abrahamson¹, Benjamin Harvey Miller², Eric Paulos¹<br>
-¹ University of California, Berkeley · ² Massachusetts Institute of Technology
+Hila Mor, Connie Gu, Rani Sheth, Chenjun Guo, Chia-Jung Kuo, Yutong Liu, Dor Abrahamson, Benjamin Harvey Miller, and Eric
+Paulos. 2027. Chromatic Movement: Embodied Interactions with Strain-Responsive Color-Changing Materials. In Proceedings of
+Twenty-first International Conference on Tangible, Embedded, and Embodied Interaction (TEI ’27). ACM, New York, NY, USA, 25 pages.
+https://doi.org/10.1145/3830006.386441
 
 Chromatic Movement is a design and fabrication system for strain-responsive, structurally-colored wearables. When the material is stretched, its nano-structure deforms and its reflected color changes continuously, with no electronics, external power, or processing. These scripts let designers preview how a pattern recorded into the material will **change color and shape as it is stretched**, before fabricating it.
 
