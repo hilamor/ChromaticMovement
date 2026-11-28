@@ -1,6 +1,6 @@
 # Chromatic Movement: Design Tool
 
-For the full paper please refer to **Chromatic Movement: Embodied Interactions with Strain-Responsive Color-Changing Materials**, TEI '27 (DOI will be added upon publication).
+For the full paper please refer to **Chromatic Movement: Embodied Interactions with Strain-Responsive Color-Changing Materials**, TEI '27 (DOI:10.1145/3830006.3864410).
 
 **Authors:** Hila Mor¹, Quan Connie Gu¹, Rani Sheth¹, Chenjun Guo¹, Chia-Jung Kuo¹, Yutong Liu¹, Dor Abrahamson¹, Benjamin Harvey Miller², Eric Paulos¹<br>
 ¹ University of California, Berkeley · ² Massachusetts Institute of Technology
